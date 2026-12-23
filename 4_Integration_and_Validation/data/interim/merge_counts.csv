@@ -1,0 +1,4 @@
+merge,key,cardinality,rows_before,rows_after,matched,only_left,only_right
+1. GeoNames + Wikipedia,geonameid,one-to-one,1622,1622,46,1576,0
+2. cities + weather coverage,geonameid,one-to-one,1622,1622,1283,339,0
+3. clean cities + yearly weather,geonameid,one-to-one,1526,1526,1195,331,0

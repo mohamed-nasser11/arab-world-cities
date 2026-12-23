@@ -1,0 +1,47 @@
+﻿wiki_city,country_code,geonameid,geonames_name,score,score_main_name_only,second_candidate,second_score,wiki_population,geonames_population,decision
+Cairo,EG,360630,Cairo,100.0,100.0,New Cairo,71.4,23200000,9606916,accepted
+Baghdad,IQ,98182,Baghdad,100.0,100.0,An Nu‘mānīyah,71.4,8000000,7216000,accepted
+Riyadh,SA,108410,Riyadh,100.0,100.0,Buraydah,72.7,7900000,4205961,accepted
+Khartoum,SD,379252,Khartoum,100.0,100.0,Khartoum North,76.2,7400000,1974647,accepted
+Dubai,AE,292223,Dubai,100.0,100.0,Bur Dubai,71.4,6650000,3790000,accepted
+Alexandria,EG,361058,Alexandria,100.0,100.0,Al Badārī,63.2,6350000,5263542,accepted
+Amman,JO,250441,Amman,100.0,100.0,Ma'an,66.7,6300000,1275857,accepted
+Kuwait City,KW,285787,Kuwait City,100.0,100.0,Ar Rumaythīyah,57.1,4825000,60064,accepted
+Casablanca,MA,2553604,Casablanca,100.0,100.0,Salé,57.1,4500000,3665954,accepted
+Algiers,DZ,2507480,Algiers,100.0,100.0,Jijel,66.7,4400000,2364230,accepted
+Damascus,SY,170654,Damascus,100.0,100.0,Ţafas,57.1,4050000,1569394,accepted
+Jeddah,SA,105343,Jeddah,100.0,100.0,Jizan,54.5,4000000,4697000,accepted
+Sanaa,YE,71137,Sanaa,100.0,100.0,Sa'dah,80.0,3400000,1937451,accepted
+Dammam,SA,110336,Dammam,100.0,100.0,Ḑamad,72.7,3000000,1252523,accepted
+Tunis,TN,2464470,Tunis,100.0,100.0,Soliman,60.0,2775000,693210,accepted
+Mecca,SA,104515,Makkah,100.0,36.4,Madinah,54.5,2775000,1578722,accepted
+Doha,QA,290030,Doha,100.0,100.0,Az̧ Z̧a‘āyin,60.0,2700000,344939,accepted
+Mogadishu,SO,53654,Mogadishu,100.0,100.0,Diinsoor,50.0,2325000,2587183,accepted
+Rabat,MA,2538475,Rabat,100.0,100.0,Ouarzazate,66.7,2150000,1655753,accepted
+Aleppo,SY,170063,Aleppo,100.0,100.0,Jablah,54.5,2025000,2098210,accepted
+Gaza City,PS,281133,Gaza,100.0,61.5,Old City,58.8,1990000,410000,accepted
+Beirut,LB,276781,Beirut,100.0,100.0,Ra’s Bayrūt,62.5,1970000,1916100,accepted
+Abu Dhabi,AE,292968,Abu Dhabi,100.0,100.0,Abū Hayl,82.4,1960000,1807000,accepted
+Tripoli,LY,2210247,Tripoli,100.0,100.0,Sīdī Bin Zīnah,53.3,1930000,1302947,accepted
+Basra,IQ,99532,Basrah,100.0,90.9,Baḥarkah,72.7,1750000,1326564,accepted
+Muscat,OM,287286,Muscat,100.0,100.0,Şalālah,54.5,1700000,797000,accepted
+Oran,DZ,2485926,Oran,100.0,100.0,Reggane,75.0,1670000,803329,accepted
+Manama,BH,290340,Manama,100.0,100.0,Madīnat Ḩamad,63.2,1580000,147074,accepted
+Mosul,IQ,99072,Mosul,100.0,100.0,Sumayl,60.0,1580000,1683000,accepted
+Medina,SA,109223,Madinah,100.0,76.9,Al Munayzilah,61.5,1560000,1300000,accepted
+Nouakchott,MR,2377450,Nouakchott,100.0,100.0,Nouadhibou,60.0,1550000,1184530,accepted
+Tangier,MA,2530335,Tangier,100.0,100.0,Tinghir,71.4,1460000,1035141,accepted
+Hargeisa,SO,57289,Hargeysa,100.0,87.5,Jamaame,66.7,1401000,477876,accepted
+Fez,MA,2548885,Fes,100.0,66.7,Safi,44.4,1330000,1191905,accepted
+Agadir,MA,2561668,Agadir,100.0,100.0,Essaouira,76.9,1300000,698310,accepted
+Taiz,YE,70225,Taiz,100.0,100.0,Ataq,66.7,1276000,940600,accepted
+Erbil,IQ,95446,Erbil,100.0,100.0,Karbala,66.7,1240000,1612700,accepted
+Sousse,TN,2464915,Sousse,100.0,100.0,Ksour Essaf,70.6,1200000,221715,accepted
+Kirkuk,IQ,94787,Kirkuk,100.0,100.0,'Ākra,60.0,1190000,1031000,accepted
+Marrakesh,MA,2542997,Marrakesh,100.0,100.0,Larache,66.7,1150000,995871,accepted
+Irbid,JO,248946,Irbid,100.0,100.0,Qīr Moāv,46.2,1090000,569068,accepted
+Hofuf,SA,109571,Al Hufūf,100.0,61.5,Ta’if,44.4,1070000,293179,accepted
+Najaf,IQ,98860,Najaf,100.0,100.0,Nasiriyah,61.5,1070000,482576,accepted
+Al Ain,AE,292913,Al Ain City,100.0,70.6,Adh Dhayd,76.9,1060000,846747,accepted
+Khamis Mushait,SA,105072,Khamis Mushait,100.0,100.0,Sayhāt,60.9,1050000,387553,accepted
+Aden,YE,415189,Aden,100.0,100.0,Sanaa,50.0,1021000,1079670,accepted
