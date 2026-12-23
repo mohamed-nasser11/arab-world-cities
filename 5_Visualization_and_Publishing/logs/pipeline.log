@@ -1,0 +1,127 @@
+2026-12-23 13:54:12,864 UTC | INFO | ===== Pipeline started =====
+2026-12-23 13:54:12,864 UTC | INFO | --- Stage: discovery ---
+2026-12-23 13:54:13,047 UTC | INFO | Manifest: 1285 raw files match their saved hash
+2026-12-23 13:54:13,416 UTC | INFO | Wikipedia: 46 cities read from largest_cities_2026-12-11.html
+2026-12-23 13:54:18,806 UTC | INFO | Discovery: 34274 GeoNames rows, 1622 Arab cities, 46 Wikipedia cities, 468295 daily weather rows
+2026-12-23 13:54:18,811 UTC | INFO | --- Stage: integration ---
+2026-12-23 13:54:20,296 UTC | INFO | Merge 1. GeoNames + Wikipedia: 46 matched, 1576 only left, 0 only right, rows 1622 -> 1622
+2026-12-23 13:54:20,306 UTC | INFO | Merge 2. cities + weather coverage: 1283 matched, 339 only left, 0 only right, rows 1622 -> 1622
+2026-12-23 13:54:20,335 UTC | INFO | Integration: 46 of 46 Wikipedia cities matched
+2026-12-23 13:54:20,336 UTC | INFO | --- Stage: cleaning ---
+2026-12-23 13:54:20,429 UTC | INFO | Cleaning: 1622 rows -> 1541 cities + 81 rejected
+2026-12-23 13:54:20,429 UTC | INFO | --- Stage: transformation ---
+2026-12-23 13:54:30,595 UTC | INFO | Merge 3. clean cities + yearly weather: 1206 matched, 335 only left, 0 only right, rows 1541 -> 1541
+2026-12-23 13:54:30,614 UTC | INFO | Transformation: 440190 daily rows -> 14472 monthly rows, 0 invalid dates
+2026-12-23 13:54:30,616 UTC | INFO | --- Stage: validation ---
+2026-12-23 13:54:31,440 UTC | WARNING | Check failed: At least 95% of cities have weather (335 rows)
+2026-12-23 13:54:31,440 UTC | INFO | Validation: 13 of 14 checks passed
+2026-12-23 13:54:31,441 UTC | INFO | --- Stage: publishing ---
+2026-12-23 13:54:33,218 UTC | INFO | Publishing: 1541 cities, 23 columns, 7 figures
+2026-12-23 13:54:33,219 UTC | INFO | ===== Pipeline finished =====
+2026-12-23 13:54:42,835 UTC | INFO | Weather: 335 cities to download
+2026-12-23 13:54:43,590 UTC | WARNING | Open-Meteo daily limit reached after 0 files. Run again tomorrow to continue.
+2026-12-23 13:56:18,843 UTC | INFO | Wikipedia: saved page found, no request sent
+2026-12-23 13:56:18,893 UTC | INFO | Wikipedia: 46 cities read from largest_cities_2026-12-11.html
+2026-12-23 13:56:25,348 UTC | INFO | Merge 1. GeoNames + Wikipedia: 46 matched, 1576 only left, 0 only right, rows 1622 -> 1622
+2026-12-23 13:56:25,359 UTC | INFO | Merge 2. cities + weather coverage: 1283 matched, 339 only left, 0 only right, rows 1622 -> 1622
+2026-12-23 13:56:25,384 UTC | INFO | Integration: 46 of 46 Wikipedia cities matched
+2026-12-23 13:56:25,503 UTC | INFO | Cleaning: 1622 rows -> 1541 cities + 81 rejected
+2026-12-23 13:56:33,338 UTC | INFO | Merge 3. clean cities + yearly weather: 1206 matched, 335 only left, 0 only right, rows 1541 -> 1541
+2026-12-23 13:56:33,358 UTC | INFO | Transformation: 440190 daily rows -> 14472 monthly rows, 0 invalid dates
+2026-12-23 13:56:34,214 UTC | WARNING | Check failed: At least 95% of cities have weather (335 rows)
+2026-12-23 13:56:34,215 UTC | INFO | Validation: 13 of 14 checks passed
+2026-12-23 13:56:36,341 UTC | INFO | Publishing: 1541 cities, 23 columns, 7 figures
+2026-12-23 13:56:38,331 UTC | INFO | ===== Pipeline started =====
+2026-12-23 13:56:38,332 UTC | INFO | --- Stage: discovery ---
+2026-12-23 13:56:38,403 UTC | INFO | Manifest: 1285 raw files match their saved hash
+2026-12-23 13:56:38,759 UTC | INFO | Wikipedia: 46 cities read from largest_cities_2026-12-11.html
+2026-12-23 13:56:43,696 UTC | INFO | Discovery: 34274 GeoNames rows, 1622 Arab cities, 46 Wikipedia cities, 468295 daily weather rows
+2026-12-23 13:56:43,699 UTC | INFO | --- Stage: integration ---
+2026-12-23 13:56:45,044 UTC | INFO | Merge 1. GeoNames + Wikipedia: 46 matched, 1576 only left, 0 only right, rows 1622 -> 1622
+2026-12-23 13:56:45,053 UTC | INFO | Merge 2. cities + weather coverage: 1283 matched, 339 only left, 0 only right, rows 1622 -> 1622
+2026-12-23 13:56:45,079 UTC | INFO | Integration: 46 of 46 Wikipedia cities matched
+2026-12-23 13:56:45,080 UTC | INFO | --- Stage: cleaning ---
+2026-12-23 13:56:45,144 UTC | INFO | Cleaning: 1622 rows -> 1541 cities + 81 rejected
+2026-12-23 13:56:45,144 UTC | INFO | --- Stage: transformation ---
+2026-12-23 13:56:52,628 UTC | INFO | Merge 3. clean cities + yearly weather: 1206 matched, 335 only left, 0 only right, rows 1541 -> 1541
+2026-12-23 13:56:52,648 UTC | INFO | Transformation: 440190 daily rows -> 14472 monthly rows, 0 invalid dates
+2026-12-23 13:56:52,650 UTC | INFO | --- Stage: validation ---
+2026-12-23 13:56:53,391 UTC | WARNING | Check failed: At least 95% of cities have weather (335 rows)
+2026-12-23 13:56:53,392 UTC | INFO | Validation: 13 of 14 checks passed
+2026-12-23 13:56:53,393 UTC | INFO | --- Stage: publishing ---
+2026-12-23 13:56:55,150 UTC | INFO | Publishing: 1541 cities, 23 columns, 7 figures
+2026-12-23 13:56:55,151 UTC | INFO | ===== Pipeline finished =====
+2026-12-23 15:02:22,692 UTC | INFO | ===== Pipeline started =====
+2026-12-23 15:02:22,692 UTC | INFO | --- Stage: discovery ---
+2026-12-23 15:02:22,775 UTC | INFO | Manifest: 1285 raw files match their saved hash
+2026-12-23 15:02:23,133 UTC | INFO | Wikipedia: 46 cities read from largest_cities_2026-12-11.html
+2026-12-23 15:02:28,388 UTC | INFO | Discovery: 34274 GeoNames rows, 1622 Arab cities, 46 Wikipedia cities, 468295 daily weather rows
+2026-12-23 15:02:28,394 UTC | INFO | --- Stage: integration ---
+2026-12-23 15:02:29,640 UTC | INFO | Merge 1. GeoNames + Wikipedia: 46 matched, 1576 only left, 0 only right, rows 1622 -> 1622
+2026-12-23 15:02:29,651 UTC | INFO | Merge 2. cities + weather coverage: 1283 matched, 339 only left, 0 only right, rows 1622 -> 1622
+2026-12-23 15:02:29,682 UTC | INFO | Integration: 46 of 46 Wikipedia cities matched
+2026-12-23 15:02:29,683 UTC | INFO | --- Stage: cleaning ---
+2026-12-23 15:02:29,752 UTC | INFO | Cleaning: 1622 rows -> 1529 cities + 93 rejected
+2026-12-23 15:02:29,753 UTC | INFO | --- Stage: transformation ---
+2026-12-23 15:02:38,448 UTC | INFO | Merge 3. clean cities + yearly weather: 1196 matched, 333 only left, 0 only right, rows 1529 -> 1529
+2026-12-23 15:02:38,465 UTC | INFO | Transformation: 436540 daily rows -> 14352 monthly rows, 0 invalid dates
+2026-12-23 15:02:38,467 UTC | INFO | --- Stage: validation ---
+2026-12-23 15:02:39,246 UTC | WARNING | Check failed: At least 95% of cities have weather (333 rows)
+2026-12-23 15:02:39,246 UTC | INFO | Validation: 13 of 14 checks passed
+2026-12-23 15:02:39,247 UTC | INFO | --- Stage: publishing ---
+2026-12-23 15:02:41,178 UTC | INFO | Publishing: 1529 cities, 24 columns, 7 figures
+2026-12-23 15:02:41,178 UTC | INFO | ===== Pipeline finished =====
+2026-12-23 15:02:56,764 UTC | INFO | ===== Pipeline started =====
+2026-12-23 15:02:56,764 UTC | INFO | --- Stage: publishing ---
+2026-12-23 15:02:58,485 UTC | INFO | Publishing: 1529 cities, 24 columns, 7 figures
+2026-12-23 15:02:58,486 UTC | INFO | ===== Pipeline finished =====
+2026-12-23 15:03:01,896 UTC | INFO | Wikipedia: saved page found, no request sent
+2026-12-23 15:03:01,942 UTC | INFO | Wikipedia: 46 cities read from largest_cities_2026-12-11.html
+2026-12-23 15:03:09,302 UTC | INFO | Merge 1. GeoNames + Wikipedia: 46 matched, 1576 only left, 0 only right, rows 1622 -> 1622
+2026-12-23 15:03:09,314 UTC | INFO | Merge 2. cities + weather coverage: 1283 matched, 339 only left, 0 only right, rows 1622 -> 1622
+2026-12-23 15:03:09,343 UTC | INFO | Integration: 46 of 46 Wikipedia cities matched
+2026-12-23 15:03:09,474 UTC | INFO | Cleaning: 1622 rows -> 1529 cities + 93 rejected
+2026-12-23 15:03:17,909 UTC | INFO | Merge 3. clean cities + yearly weather: 1196 matched, 333 only left, 0 only right, rows 1529 -> 1529
+2026-12-23 15:03:17,930 UTC | INFO | Transformation: 436540 daily rows -> 14352 monthly rows, 0 invalid dates
+2026-12-23 15:03:58,298 UTC | INFO | Wikipedia: saved page found, no request sent
+2026-12-23 15:03:58,350 UTC | INFO | Wikipedia: 46 cities read from largest_cities_2026-12-11.html
+2026-12-23 15:04:05,749 UTC | INFO | Merge 1. GeoNames + Wikipedia: 46 matched, 1576 only left, 0 only right, rows 1622 -> 1622
+2026-12-23 15:04:05,759 UTC | INFO | Merge 2. cities + weather coverage: 1283 matched, 339 only left, 0 only right, rows 1622 -> 1622
+2026-12-23 15:04:05,786 UTC | INFO | Integration: 46 of 46 Wikipedia cities matched
+2026-12-23 15:04:05,921 UTC | INFO | Cleaning: 1622 rows -> 1529 cities + 93 rejected
+2026-12-23 15:04:15,132 UTC | INFO | Merge 3. clean cities + yearly weather: 1196 matched, 333 only left, 0 only right, rows 1529 -> 1529
+2026-12-23 15:04:15,155 UTC | INFO | Transformation: 436540 daily rows -> 14352 monthly rows, 0 invalid dates
+2026-12-23 15:04:15,922 UTC | WARNING | Check failed: At least 95% of cities have weather (333 rows)
+2026-12-23 15:04:15,923 UTC | INFO | Validation: 13 of 14 checks passed
+2026-12-23 15:04:17,806 UTC | INFO | Publishing: 1529 cities, 24 columns, 7 figures
+2026-12-23 19:50:43,940 UTC | INFO | ===== Pipeline started =====
+2026-12-23 19:50:43,941 UTC | INFO | --- Stage: discovery ---
+2026-12-23 19:50:44,156 UTC | INFO | Manifest: 1285 raw files match their saved hash
+2026-12-23 19:50:44,510 UTC | INFO | Wikipedia: 46 cities read from largest_cities_2026-12-11.html
+2026-12-23 19:50:49,160 UTC | INFO | Discovery: 34274 GeoNames rows, 1622 Arab cities, 46 Wikipedia cities, 468295 daily weather rows
+2026-12-23 19:50:49,166 UTC | INFO | --- Stage: integration ---
+2026-12-23 19:50:50,095 UTC | INFO | Merge 1. GeoNames + Wikipedia: 46 matched, 1576 only left, 0 only right, rows 1622 -> 1622
+2026-12-23 19:50:50,103 UTC | INFO | Merge 2. cities + weather coverage: 1283 matched, 339 only left, 0 only right, rows 1622 -> 1622
+2026-12-23 19:50:50,127 UTC | INFO | Integration: 46 of 46 Wikipedia cities matched
+2026-12-23 19:50:50,128 UTC | INFO | --- Stage: cleaning ---
+2026-12-23 19:50:50,203 UTC | INFO | Cleaning: 1622 rows -> 1526 cities + 96 rejected
+2026-12-23 19:50:50,204 UTC | INFO | --- Stage: transformation ---
+2026-12-23 19:50:57,310 UTC | INFO | Merge 3. clean cities + yearly weather: 1195 matched, 331 only left, 0 only right, rows 1526 -> 1526
+2026-12-23 19:50:57,328 UTC | INFO | Transformation: 436175 daily rows -> 14340 monthly rows, 0 invalid dates
+2026-12-23 19:50:57,330 UTC | INFO | --- Stage: validation ---
+2026-12-23 19:50:58,081 UTC | WARNING | Check failed: At least 95% of cities have weather (331 rows)
+2026-12-23 19:50:58,082 UTC | INFO | Validation: 13 of 14 checks passed
+2026-12-23 19:50:58,083 UTC | INFO | --- Stage: publishing ---
+2026-12-23 19:50:59,620 UTC | INFO | Publishing: 1526 cities, 25 columns, 7 figures
+2026-12-23 19:50:59,620 UTC | INFO | ===== Pipeline finished =====
+2026-12-23 19:51:15,024 UTC | INFO | Wikipedia: saved page found, no request sent
+2026-12-23 19:51:15,068 UTC | INFO | Wikipedia: 46 cities read from largest_cities_2026-12-11.html
+2026-12-23 19:51:21,269 UTC | INFO | Merge 1. GeoNames + Wikipedia: 46 matched, 1576 only left, 0 only right, rows 1622 -> 1622
+2026-12-23 19:51:21,279 UTC | INFO | Merge 2. cities + weather coverage: 1283 matched, 339 only left, 0 only right, rows 1622 -> 1622
+2026-12-23 19:51:21,301 UTC | INFO | Integration: 46 of 46 Wikipedia cities matched
+2026-12-23 19:51:21,417 UTC | INFO | Cleaning: 1622 rows -> 1526 cities + 96 rejected
+2026-12-23 19:51:28,816 UTC | INFO | Merge 3. clean cities + yearly weather: 1195 matched, 331 only left, 0 only right, rows 1526 -> 1526
+2026-12-23 19:51:28,836 UTC | INFO | Transformation: 436175 daily rows -> 14340 monthly rows, 0 invalid dates
+2026-12-23 19:51:29,593 UTC | WARNING | Check failed: At least 95% of cities have weather (331 rows)
+2026-12-23 19:51:29,595 UTC | INFO | Validation: 13 of 14 checks passed
+2026-12-23 19:51:31,329 UTC | INFO | Publishing: 1526 cities, 25 columns, 7 figures

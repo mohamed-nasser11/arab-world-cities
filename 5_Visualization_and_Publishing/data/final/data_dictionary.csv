@@ -1,0 +1,53 @@
+﻿file,column,description,source,unit
+arab_cities.csv,geonameid,"GeoNames ID, unique for each city",GeoNames,
+arab_cities.csv,name,City name,GeoNames,
+arab_cities.csv,asciiname,City name in plain English letters,GeoNames,
+arab_cities.csv,latitude,Latitude,GeoNames,degrees
+arab_cities.csv,longitude,Longitude,GeoNames,degrees
+arab_cities.csv,feature_code,"Type of place, for example PPLC = capital",GeoNames,
+arab_cities.csv,country_code,Two-letter country code,GeoNames,
+arab_cities.csv,country,Country name,computed,
+arab_cities.csv,admin1_code,Governorate or region code,GeoNames,
+arab_cities.csv,population,Population; empty when unknown,GeoNames,people
+arab_cities.csv,timezone,IANA time zone name,GeoNames,
+arab_cities.csv,modification_date,Last update of the GeoNames record,GeoNames,date
+arab_cities.csv,wiki_city,Name in the Wikipedia table; empty when not listed,Wikipedia,
+arab_cities.csv,match_score,Name similarity of the match,computed,0-100
+arab_cities.csv,wiki_rank,Rank in the Wikipedia table,Wikipedia,
+arab_cities.csv,wiki_population,Population of the urban area,Wikipedia,people
+arab_cities.csv,elevation_m,"Elevation, from the dem column",GeoNames,metres
+arab_cities.csv,name_ar,Arabic name,GeoNames or our list,
+arab_cities.csv,name_ar_source,Where the Arabic name came from: GeoNames or our list,computed,
+arab_cities.csv,name_ar_normalized,"Arabic name with unified letters, for search",computed,
+arab_cities.csv,founded_year,Founding year; negative = BCE; a century gives its first year,Wikipedia,year
+arab_cities.csv,year_temp_mean,Mean of the daily means in 2025,Open-Meteo,°C
+arab_cities.csv,year_temp_max,Highest daily maximum in 2025,Open-Meteo,°C
+arab_cities.csv,year_temp_min,Lowest daily minimum in 2025,Open-Meteo,°C
+arab_cities.csv,weather_days,Days with weather data; 0 = no weather file,Open-Meteo,days
+monthly_climate.csv,geonameid,"City ID, joins to arab_cities.csv",GeoNames,
+monthly_climate.csv,name,City name,GeoNames,
+monthly_climate.csv,country_code,Two-letter country code,GeoNames,
+monthly_climate.csv,month,"Month of 2025, local time",computed,1-12
+monthly_climate.csv,temp_mean,Mean of the daily means,Open-Meteo,°C
+monthly_climate.csv,temp_max,Highest daily maximum,Open-Meteo,°C
+monthly_climate.csv,temp_min,Lowest daily minimum,Open-Meteo,°C
+monthly_climate.csv,days,Days with data,computed,days
+city_month_temperature.csv,geonameid,City ID,GeoNames,
+city_month_temperature.csv,name,City name,GeoNames,
+city_month_temperature.csv,country_code,Two-letter country code,GeoNames,
+city_month_temperature.csv,1 to 12,Mean temperature of that month,Open-Meteo,°C
+timezones_2025.csv,timezone,IANA time zone name,GeoNames,
+timezones_2025.csv,cities,Cities with weather,computed,cities
+timezones_2025.csv,january_offset,UTC offset on 1 January,computed,hours
+timezones_2025.csv,lowest_offset,Lowest UTC offset in the year,computed,hours
+timezones_2025.csv,highest_offset,Highest UTC offset in the year,computed,hours
+timezones_2025.csv,changes_clock,True when the clock changes during the year,computed,
+egypt_summer_heat.csv,geonameid,City ID,GeoNames,
+egypt_summer_heat.csv,name,City name,GeoNames,
+egypt_summer_heat.csv,name_ar,Arabic name,GeoNames or our list,
+egypt_summer_heat.csv,latitude,Latitude,GeoNames,degrees
+egypt_summer_heat.csv,longitude,Longitude,GeoNames,degrees
+egypt_summer_heat.csv,population,Population,GeoNames,people
+egypt_summer_heat.csv,summer_mean,"Mean temperature, June to August 2025",Open-Meteo,°C
+egypt_summer_heat.csv,hottest_day_max,Highest temperature of the summer,Open-Meteo,°C
+egypt_summer_heat.csv,hot_days,Days that reached 40 °C or more,computed,days
