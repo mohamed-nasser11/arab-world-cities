@@ -1,0 +1,15 @@
+﻿step,column,rule,rows_affected,before_example,after_example
+1 discovery,country_code,keep the 22 Arab League countries,32652,AD,row rejected
+3 cleaning,population,"0 means unknown, so it becomes missing",0,0,missing
+3 cleaning,elevation_m,"use dem, because elevation is almost empty; -9999 becomes missing",2,-9999,missing
+3 cleaning,feature_code,"reject sections of a city, destroyed places and settlements",80,Al Mawşil al Jadīdah (PPLX),row rejected
+3 cleaning,geonameid,"same name, country, governorate and population: keep the newest record",1,Al ‘Aqīq,older row rejected
+3 cleaning,geonameid,"same city under two spellings, checked by hand (list in config.yaml)",15,Turaif / Ţurayf,one row rejected
+3 cleaning,country,add the full country name,1526,EG,Egypt
+3 cleaning,name_ar,take the Arabic name out of the alternate names cell,885,many names in one cell,أم القيوين
+3 cleaning,name_ar,missing or wrong in GeoNames: use data/reference/arabic_names.csv,641,missing,عجمان
+3 cleaning,name_ar_normalized,"unify alef, yaa and taa marbuta; remove tashkeel",636,أم القيوين,ام القيوين
+3 cleaning,founded_year,extract the year with regex; negative means BCE,46,1833 CE [ 8 ],1833
+4 transformation,date_local,parse with format %Y-%m-%d; invalid dates are rejected,0,2025-01-01,2025-01-01
+4 transformation,day_start_utc,local midnight converted to UTC with the city time zone,436175,2025-01-01 Africa/Algiers,2024-12-31 23:00:00+00:00
+4 transformation,geonameid,weather days of rejected places are not used,32120,,

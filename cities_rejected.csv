@@ -1,0 +1,97 @@
+﻿geonameid,name,country_code,feature_code,population,reject_reason
+290581,Umm Suqaym,AE,PPLX,16459,"section of a city, not a city"
+291061,Ar Rāshidīyah,AE,PPLX,38425,"section of a city, not a city"
+291775,Jumayrā,AE,PPLX,39080,"section of a city, not a city"
+292261,Dayrah,AE,PPLX,400000,"section of a city, not a city"
+292991,Abū Hayl,AE,PPLX,18043,"section of a city, not a city"
+385024,As Saţwah,AE,PPLX,40997,"section of a city, not a city"
+414901,Al Ḩamīdīyah,AE,PPLX,27000,"section of a city, not a city"
+6691079,Al Waheda,AE,PPLX,21608,"section of a city, not a city"
+6691091,Al Karama,AE,PPLX,75560,"section of a city, not a city"
+6691096,Al Wasl,AE,PPLX,22153,"section of a city, not a city"
+8200824,Mirdif,AE,PPLX,60288,"section of a city, not a city"
+8201275,Hawr al ‘Anz,AE,PPLX,84661,"section of a city, not a city"
+8225407,Mankhūl,AE,PPLX,41244,"section of a city, not a city"
+8226485,Nāyf,AE,PPLX,53075,"section of a city, not a city"
+8226590,Al Murar al Qadīm,AE,PPLX,19831,"section of a city, not a city"
+8469658,Al Warqaa,AE,PPLX,59111,"section of a city, not a city"
+8469668,International City,AE,PPLX,120000,"section of a city, not a city"
+8469788,Dubai Marina,AE,PPLX,120000,"section of a city, not a city"
+8469811,Dubai Internet City,AE,PPLX,24000,"section of a city, not a city"
+8469819,Al Safa,AE,PPLX,15672,"section of a city, not a city"
+8475866,Ar Rumaylah,AE,PPLX,86000,"section of a city, not a city"
+8475923,Al Jurf,AE,PPLX,18000,"section of a city, not a city"
+8476509,Al Majaz,AE,PPLX,116503,"section of a city, not a city"
+8541937,Dubai Festival City,AE,PPLX,77000,"section of a city, not a city"
+8541977,Dubai International Financial Centre,AE,PPLX,36000,"section of a city, not a city"
+11048853,Dubai Investments Park,AE,PPLX,160000,"section of a city, not a city"
+13118420,Al Bada'a,AE,PPLX,18816,"section of a city, not a city"
+13118421,Al Muteena,AE,PPLX,48739,"section of a city, not a city"
+13118422,Al Mizhar First,AE,PPLX,17498,"section of a city, not a city"
+13118424,Dubai Silicon Oasis,AE,PPLX,90000,"section of a city, not a city"
+13118431,Al Furjan,AE,PPLX,26000,"section of a city, not a city"
+13118432,Business Bay,AE,PPLX,191000,"section of a city, not a city"
+13118433,Al Qusais 1,AE,PPLX,48378,"section of a city, not a city"
+352262,Heliopolis,EG,PPLX,387000,"section of a city, not a city"
+353225,Madīnat an Naşr,EG,PPLX,668413,"section of a city, not a city"
+356436,Ḩadā’iq al Qubbah,EG,PPLX,339612,"section of a city, not a city"
+358683,Būlāq Abū al ‘Ilā,EG,PPLX,51741,"section of a city, not a city"
+410366,Al-Manākh,EG,PPLX,84679,"section of a city, not a city"
+8134081,Al Qāhirah al Jadīdah,EG,PPLX,313139,"section of a city, not a city"
+98885,‘Anat al Qadīmah,IQ,PPLW,19719,destroyed place
+99071,Al Mawşil al Jadīdah,IQ,PPLX,2065597,"section of a city, not a city"
+99369,Al Hārithah,IQ,PPLX,92395,"section of a city, not a city"
+248583,Ḩayy Khildā,JO,PPLX,251000,"section of a city, not a city"
+250152,Aydūn,JO,PPLX,18376,"section of a city, not a city"
+250461,Ḩayy al Quwaysimah,JO,PPLX,32396,"section of a city, not a city"
+285663,Bayān,KW,PPLX,30635,"section of a city, not a city"
+285704,As Sālimīyah,KW,PPLX,147649,"section of a city, not a city"
+285726,Ar Rumaythīyah,KW,PPLX,58135,"section of a city, not a city"
+387958,Salwá,KW,PPLX,40945,"section of a city, not a city"
+388065,Ar Rābiyah,KW,PPLX,36447,"section of a city, not a city"
+268743,Ra’s Bayrūt,LB,PPLX,1251739,"section of a city, not a city"
+2548878,New Fes,MA,PPLX,22451,"section of a city, not a city"
+2548880,Fès al Bali,MA,PPLX,156000,"section of a city, not a city"
+8542188,Dakhla,MA,PPLX,55618,"section of a city, not a city"
+10374906,Dchira El Jihadia,MA,PPLX,109564,"section of a city, not a city"
+288789,Barkā’,OM,PPLX,81647,"section of a city, not a city"
+282993,Ma‘ale Adummim,PS,STLMT,38193,"Israeli settlement, not an Arab city"
+6945291,Old City,PS,PPLX,36000,"section of a city, not a city"
+289511,Al ‘Unayzah,QA,PPLX,39761,"section of a city, not a city"
+289738,Madīnat Khalīfah,QA,PPLX,44459,"section of a city, not a city"
+411752,As Sulţah al Jadīdah,QA,PPLX,27432,"section of a city, not a city"
+411759,Al Manşūrah,QA,PPLX,65493,"section of a city, not a city"
+411760,An Najmah,QA,PPLX,43695,"section of a city, not a city"
+411763,Al Hilāl al Gharbīyah,QA,PPLX,15461,"section of a city, not a city"
+411768,Al Hilāl ash Sharqīyah,QA,PPLX,15461,"section of a city, not a city"
+411803,Al Ghānim,QA,PPLX,19010,"section of a city, not a city"
+411820,As Sadd,QA,PPLX,36077,"section of a city, not a city"
+11207824,Umm Lakhbā,QA,PPLX,16993,"section of a city, not a city"
+12219798,Farīj Kulayb,QA,PPLX,33263,"section of a city, not a city"
+12242643,Al Maţār al ‘Atīq,QA,PPLX,76774,"section of a city, not a city"
+12242644,Ath Thumāmah Sab‘ah wa Arba‘ūn,QA,PPLX,22284,"section of a city, not a city"
+12242645,Ath Thumāmah Sittah wa Arba‘ūn,QA,PPLX,22284,"section of a city, not a city"
+12242646,Ath Thumāmah Khamsūn,QA,PPLX,22284,"section of a city, not a city"
+12242742,Farīj al Amīr,QA,PPLX,33263,"section of a city, not a city"
+105586,‘Irqah,SA,PPLX,42179,"section of a city, not a city"
+107991,Thuqbah,SA,PPLX,248888,"section of a city, not a city"
+2472833,Zouila,TN,PPLX,44349,"section of a city, not a city"
+2473466,El Ksar,TN,PPLX,33729,"section of a city, not a city"
+12037388,Den Den,TN,PPLX,26787,"section of a city, not a city"
+12037507,Boumhel El Bassatine,TN,PPLX,40101,"section of a city, not a city"
+110059,Al ‘Aqīq,SA,PPL,19269,duplicate of a newer record
+433441,Banī Suwayf al Jadīdah,EG,PPL,32278,same city as geonameid 13118928
+7521348,Ain Sukhna,EG,PPL,45552,same city as geonameid 359541
+12640357,Al-Khārijah,EG,PPL,83108,same city as geonameid 360923
+98822,‘Aqrah,IQ,PPLA2,23000,same city as geonameid 445694
+10303650,Simele,IQ,PPL,152512,same city as geonameid 90532
+250624,Qīr Moāv,JO,PPL,22581,same city as geonameid 6946409
+2216885,Zawiya,LY,PPL,186123,same city as geonameid 2218970
+2532394,Souq Larb’a al Gharb,MA,PPLA3,44059,same city as geonameid 12718688
+2538027,Reçani,MA,PPL,20469,same city as geonameid 12718664
+101312,Turaif,SA,PPL,40819,same city as geonameid 101313
+102985,Raḩīmah,SA,PPL,41188,same city as geonameid 102891
+379014,Al Qiţena,SD,PPL,18321,same city as geonameid 13132451
+379302,El Geneina Fort,SD,PPL,134264,same city as geonameid 379303
+380151,Ad Dindar,SD,PPL,15144,same city as geonameid 13132448
+2473420,Ouardenine,TN,PPL,18287,same city as geonameid 7870039
