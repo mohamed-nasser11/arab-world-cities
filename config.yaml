@@ -1,0 +1,69 @@
+# Every path, address, date range and threshold of the project lives here.
+project:
+  name: Arab World Cities Dataset
+  number: 13
+  team: XX
+  contact_email: ndamahmmoud@gmail.com      # sent in the User-Agent header
+
+sources:
+  geonames:
+    url: https://download.geonames.org/export/dump/cities15000.zip
+  wikipedia:
+    page_url: https://en.wikipedia.org/wiki/List_of_largest_cities_in_the_Arab_world
+    robots_url: https://en.wikipedia.org/robots.txt
+  open_meteo:
+    url: https://archive-api.open-meteo.com/v1/archive
+    start_date: "2025-01-01"
+    end_date: "2025-12-31"
+    daily: [temperature_2m_mean, temperature_2m_max, temperature_2m_min]
+
+requests:
+  timeout_seconds: 30
+  max_retries: 3
+  delay_seconds: 3                          # wait between two requests (rule: at least 1)
+
+arab_league: [AE, BH, DJ, DZ, EG, IQ, JO, KM, KW, LB, LY, MA, MR, OM, PS, QA, SA, SD, SO, SY, TN, YE]
+
+matching:
+  accept_score: 90                          # at or above: accepted
+  review_score: 75                          # between the two: a person must decide
+
+cleaning:
+  missing_elevation_code: -9999
+  rejected_feature_codes:                   # GeoNames codes that are not a city
+    PPLX: section of a city, not a city
+    PPLW: destroyed place
+  rejected_geonameids:
+    282993: Israeli settlement, not an Arab city
+  keep_geonameids: [7303419]                # East Jerusalem: PPLX, but the only record of the city
+  reviewed_duplicates:                      # same city, two spellings; checked by hand. rejected id: kept id
+    7521348: 359541                         # Ain Sukhna (EG)
+    433441: 13118928                        # New Beni Suef (EG)
+    10303650: 90532                         # Sumayl / Simele (IQ)
+    98822: 445694                           # Aqrah / Akra (IQ)
+    250624: 6946409                         # Karak / Qir Moav (JO)
+    2216885: 2218970                        # Zawiya (LY)
+    2532394: 12718688                       # Souk El Arbaa (MA)
+    2538027: 12718664                       # Rissani / Moulay Ali Cherif (MA)
+    101312: 101313                          # Turaif (SA)
+    102985: 102891                          # Ras Tanura / Rahimah (SA)
+    379302: 379303                          # El Geneina (SD)
+    2473420: 7870039                        # Ouardanine (TN)
+    12640357: 360923                        # Kharga (EG): same governorate and population
+    380151: 13132448                        # Ad Dindar (SD)
+    379014: 13132451                        # Al Qutaynah (SD)
+
+validation:
+  latitude: [-13, 38]
+  longitude: [-18, 60]
+  temperature: [-30, 60]
+  min_weather_share: 0.95                   # share of final cities that must have weather
+
+figures:
+  line_chart_cities: [Cairo, Riyadh, Baghdad, Casablanca, Beirut, Khartoum]
+
+personal_twist:                             # summer heat in Egypt
+  country_code: EG
+  start_date: "2025-06-01"
+  end_date: "2025-08-31"
+  hot_day_celsius: 40

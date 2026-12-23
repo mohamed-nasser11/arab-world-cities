@@ -1,0 +1,2 @@
+# Git must not change line endings in raw files, or their hashes will not match
+data/raw/** -text
